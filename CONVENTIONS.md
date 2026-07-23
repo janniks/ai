@@ -7,6 +7,7 @@
 ## Prose & references
 
 - **Don't name other skills in prose — describe the action.** Let the conversation route to the right skill instead of hard-linking `/skill-name`. (Exceptions: the workflow chain in `AGENTS.md`, and the README/docs install lists.)
+  - **mattpocock-ecosystem skills may name each other** (`tdd`, `code-review`, `grilling`, `diagnosing-bugs`, …) to stay faithful to the originals. Still avoid naming `implement` — describe implementation as happening slice by slice.
 - **Purge retired concepts by name.** When something is removed, delete its term from prose — a new reader won't know what it was (e.g. no "separate plan", no `-DRAFT.md` once those left the flow).
 - **Refer to content by its role, not its heading/anchor** — "the extracted rules", not `` `## For agents` `` — so renames don't break references.
 - **Refer to models as `` default `model` ``** (lowercase, backticked) with "or cheaper" / "or above" — e.g. `` default `sonnet` or cheaper ``, `` default `opus` or above ``.
