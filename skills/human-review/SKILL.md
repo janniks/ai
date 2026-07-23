@@ -74,4 +74,4 @@ Loop passes as new rules accumulate. For big scopes, the Workflow tool (pipeline
 - Every box ticked, no open `UNSURE.md` entries from this review.
 - Offer to append `## For agents` to `CONVENTIONS.md` (create if missing) so the rules outlive the guide — dedupe against what's already there.
 - The guide has served; delete it or leave the fully-ticked file, whichever the human prefers.
-- Stage in narrow slices with `/prepare-commit` if asked — guide and scratch docs stay unstaged.
+- Commit in narrow slices if asked — guide and scratch docs stay out.
