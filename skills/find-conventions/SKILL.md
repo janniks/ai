@@ -63,7 +63,7 @@ Interesting, load-bearing quirks of how this codebase is built — the things a 
 
 </conventions-template>
 
-If `CONVENTIONS.md` already has rules (e.g. from a `/human-review`), merge — dedupe, keep the sharper wording, update the scan stamp.
+If `CONVENTIONS.md` already has rules, merge — dedupe, keep the sharper wording, update the scan stamp.
 
 ## 4. Confirm
 
