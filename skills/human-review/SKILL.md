@@ -17,7 +17,7 @@ Determine scope from the user: all files, an explicit list, or a diff/branch (`g
 
 Read-only pass (fan out sub-agents for large scopes, 2–5 related files each — inventory and report, no edits). Cluster the files along whatever axes fit (subsystem, file type, risk, expected churn) and sort so the most rule-yielding representative files come first — early files calibrate the rules that accelerate the rest.
 
-Order by the priority of the change, not by complexity: lead with what shapes UX and what would be locked in by a breaking change, so the order itself tells the story of the overall change.
+Order by the change's priority, not its complexity: lead with what shapes UX and what a breaking change would lock in, so the order itself tells the story of the overall change.
 
 ## 2. Write `REVIEW_GUIDE.md`
 
