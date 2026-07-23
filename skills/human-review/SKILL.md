@@ -13,7 +13,7 @@ The guide is temporary — done when every box is ticked. Rules survive it (`## 
 
 ## 1. Scope, cluster, and prioritize
 
-Determine scope from the user: all files, an explicit list, or a diff/branch (`git diff <ref>...HEAD --name-only`).
+Determine scope from the human: all files, an explicit list, or a diff/branch (`git diff <ref>...HEAD --name-only`).
 
 Read-only pass (fan out sub-agents for large scopes, 2–5 related files each — inventory and report, no edits). Cluster the files along whatever axes fit (subsystem, file type, risk, expected churn) and sort so the most rule-yielding representative files come first — early files calibrate the rules that accelerate the rest.
 
@@ -73,5 +73,5 @@ Loop passes as new rules accumulate. For big scopes, the Workflow tool (pipeline
 
 - Every box ticked, no open `UNSURE.md` entries from this review.
 - Offer to append the extracted rules to `CONVENTIONS.md` (create if missing) so the rules outlive the guide — dedupe against what's already there.
-- The guide has served; delete it if the user agrees.
+- The guide has served; delete it if the human agrees.
 - Commit in narrow slices if asked — guide and scratch docs stay out.
