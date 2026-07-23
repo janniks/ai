@@ -11,7 +11,7 @@ A human-paced review of many files, accelerated by rules. The human ticks files 
 
 The guide is temporary — done when every box is ticked. Rules survive it (`## For agents`, then optionally `CONVENTIONS.md`).
 
-## 1. Scope + cluster
+## 1. Scope, cluster, and prioritize
 
 Determine scope from the user: all files, an explicit list, or a diff/branch (`git diff <ref>...HEAD --name-only`).
 
