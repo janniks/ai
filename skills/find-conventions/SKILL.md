@@ -38,6 +38,8 @@ At repo root. Not too long — this file is read in completion before every feat
 
 Store conventions as bullets and short sections, **never tables** — tables bloat the diff and rot silently. (Tables are great for *talking the user through* the conventions live in chat; just don't persist them here.) Where a count helps paint the picture, mark it approximate — `~40` or `30+` — so a number that drifts as the code changes never reads as exact.
 
+The template below is a loose guide, not a form: skip sections that don't apply and add ones the scan surfaces. Intent over exact structure — the sub-agents shape the file around what they actually find.
+
 <conventions-template>
 
 # Conventions
