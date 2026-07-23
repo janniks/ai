@@ -26,7 +26,7 @@ For big codebases use the Workflow tool; a final merge step dedupes across agent
 
 ## 2. Review — a strong model judges the list
 
-A single stronger agent (Opus-level or above) reviews the merged list against the skeleton only — exported symbol names, signatures, module structure (AST-level output, not full bodies). Its job is judgment, not discovery:
+A single stronger agent (default `opus` or above) reviews the merged list against the skeleton only — exported symbol names, signatures, module structure (AST-level output, not full bodies). Its job is judgment, not discovery:
 
 - Promote real conventions; demote coincidences and contested habits.
 - Resolve conflicts into one convention or an honest "two styles coexist: X in tests, Y in src".
