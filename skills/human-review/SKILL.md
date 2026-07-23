@@ -39,12 +39,6 @@ Rules collected during this review. Read before any pass; append as they emerge.
 
 - R1: <rule, imperative, testable> (source: <file or human diff>)
 
-### Locks
-
-Ticked files are reviewed. Later rule passes may apply only trivial/cosmetic changes to them (typo, comment hygiene, formatting) and must report every touch. Anything more: untick the box and tell the human why.
-
-- Hard-locked (no touches at all): <paths, if the human names any>
-
 </review-guide-template>
 
 ## 3. Calibrate
@@ -61,12 +55,14 @@ Per file, until every box is ticked:
 - **Human edited manually?** Diff it (`git diff -- <file>`), extract the rule(s) the edit implies, propose them with the diff as evidence ("your change X→Y implies rule: …"), and append the locked ones to `## For agents`. This is the accelerator — one manual edit teaches a rule for every remaining file.
 - Judgment calls you had to make alone go to `UNSURE.md`, never silently decided.
 
+**Locks.** A ticked box means the file is reviewed. Later rule passes may apply only trivial/cosmetic changes to it (typo, comment hygiene, formatting) and must report every touch; anything more, untick the box and tell the human why. Files the human names as hard-locked get no touches at all.
+
 ## 5. Rule passes
 
 When a rule (or batch) locks, apply it across the unticked files via sub-agents:
 
 - Partition by **explicit file lists** — never globs, each file in exactly one list.
-- Each agent's prompt carries `## For agents` and `### Locks` pasted verbatim — the agent has no other access to them — plus hard constraints: only your list, only these rules, no renames/reformats beyond the rule.
+- Each agent's prompt carries `## For agents` pasted verbatim — the agent has no other access to it — plus the lock rules above and hard constraints: only your list, only these rules, no renames/reformats beyond the rule.
 - Verify after each pass: typecheck/tests as the repo supports. Relay each agent's touched-file report to the human.
 
 Loop passes as new rules accumulate. For big scopes, the Workflow tool (pipeline per file list) beats hand-spawning agents.
