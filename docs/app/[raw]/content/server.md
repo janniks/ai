@@ -1,6 +1,6 @@
 > This file is meant for agents.
 
-You are supposed to do the following (assumung Ubuntu server, do similar steps for other distros)
+You are supposed to do the following (assuming Ubuntu server, do similar steps for other distros)
 
 ## 1. Install essentials
 
@@ -8,7 +8,7 @@ You are supposed to do the following (assumung Ubuntu server, do similar steps f
 
 ## 2. Update configs
 
-Update exisiting configs or create new ones.
+Update existing configs or create new ones.
 
 ### tmux
 
