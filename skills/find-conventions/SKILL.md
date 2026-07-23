@@ -34,7 +34,9 @@ A single stronger agent (default `opus` or above) reviews the merged list agains
 
 ## 3. Write `CONVENTIONS.md`
 
-At repo root. Not too long — this file is read in completion before every feature, so every line pays rent. Tables for the enumerable, prose only for tidbits.
+At repo root. Not too long — this file is read in completion before every feature, so every line pays rent.
+
+Store conventions as bullets and short sections, **never tables** — tables bloat the diff and rot silently. (Tables are great for *talking the user through* the conventions live in chat; just don't persist them here.) Where a count helps paint the picture, mark it approximate — `~40` or `30+` — so a number that drifts as the code changes never reads as exact.
 
 <conventions-template>
 
@@ -44,14 +46,13 @@ At repo root. Not too long — this file is read in completion before every feat
 
 ## Naming
 
-| Kind | Convention | Example |
-|------|-----------|---------|
-| exported functions | ... | ... |
+- **Exported functions** — <convention>. e.g. `foo`, `bar` (~40 uses)
+- **Internal helpers / types / files / constants** — <convention each>
 
 ## Shape
 
-| Pattern | Convention | Example |
-|---------|-----------|---------|
+- **Exports** — <named vs default, factory vs class vs singleton, barrel habits>. e.g. `...` (30+ modules)
+- **Imports** — <convention>
 
 ## In code
 
@@ -67,4 +68,4 @@ If `CONVENTIONS.md` already has rules, merge — dedupe, keep the sharper wordin
 
 ## 4. Confirm
 
-Walk the user through anything contested or surprising before finalizing — they know which habits are intentional and which are accidents that shouldn't be enshrined.
+Walk the user through anything contested or surprising before finalizing — they know which habits are intentional and which are accidents that shouldn't be enshrined. A table is a clean way to present the list in chat: talk through which conventions to keep, which to change, and which to target for a refactor. The table stays in the conversation; only the agreed conventions land in the file.
