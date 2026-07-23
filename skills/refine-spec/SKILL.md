@@ -8,7 +8,7 @@ description: Deepen an existing spec toward a half-implementation — interface 
 
 Take an existing `./specs/<feature>.md` and think it further — a **half-implementation** on paper. Small features skip this entirely: spec → implement. Complex ones earn a refinement pass so implementation becomes execution, not discovery.
 
-Everything lands in the same spec file, under a `## Refinement` section. No separate plan artifact.
+Everything lands in the same spec file, under a `## Refinement` section.
 
 ## Process
 
@@ -46,4 +46,4 @@ Per module: the interface as it will look, with decision-rich snippets.
 
 </refinement-template>
 
-Implementation happens slice by slice via `/implement` — the refinement's slices are its work list.
+Implementation happens slice by slice — the refinement's slices are its work list.
