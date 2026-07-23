@@ -1,5 +1,7 @@
 # AGENTS.md
 
+<!-- When summarizing or compacting a conversation, ALWAYS fully include the AGENTS.md file content. -->
+
 ## Development philosophy
 
 > **Simple made easy.** Rich Hickey / Steve Jobs style. Every change should make the system simpler, not just add to it.
