@@ -1,41 +1,8 @@
 ---
 title: Overview
-description: Personal collection of agent skills and the workflow that uses them.
+description: Small, plain-text skills for coding agents — install the full set or pick individual skills.
 ---
 
-## Skills
+import { DocsOverview } from '@/components/docs-overview';
 
-### Install
-
-Install all skills with the following command:
-
-```bash
-npx skills add janniks/ai
-```
-
----
-
-Or install a single skill with `npx skills add janniks/ai/<name>`. Every shipped skill has a page below.
-
-<Cards>
-  <Card title="create-spec" href="/docs/skills/create-spec" description="Create a spec through interview, exploration, and module design." />
-  <Card title="refine-spec" href="/docs/skills/refine-spec" description="Deepen a spec toward a half-implementation with vertical slices." />
-  <Card title="implement" href="/docs/skills/implement" description="Execute a spec slice by slice, with TDD and review per commit." />
-  <Card title="tdd" href="/docs/skills/tdd" description="Test-driven development — red-green-refactor." />
-  <Card title="code-review" href="/docs/skills/code-review" description="Review changes along Standards and Spec axes in parallel." />
-  <Card title="diagnosing-bugs" href="/docs/skills/diagnosing-bugs" description="A diagnosis loop for hard bugs and performance regressions." />
-  <Card title="prototype" href="/docs/skills/prototype" description="Build a throwaway prototype to answer a design question." />
-  <Card title="find-conventions" href="/docs/skills/find-conventions" description="Distill a codebase's conventions into CONVENTIONS.md." />
-  <Card title="human-review" href="/docs/skills/human-review" description="Human-paced file review whose corrections become rules." />
-  <Card title="improve-codebase-architecture" href="/docs/skills/improve-codebase-architecture" description="Find deepening opportunities and grill through your pick." />
-  <Card title="prepare-commit" href="/docs/skills/prepare-commit" description="Stage the agent's own changes for signing-key users." />
-</Cards>
-
-## Prompts
-
-- [`/agents`](/agents) -
-- [`/server`](/server) -
-
-## References
-
-- [Agent Skills](https://agentskills.io/)
+<DocsOverview />

@@ -1,3 +1,40 @@
 @import 'tailwindcss';
 @import 'fumadocs-ui/css/neutral.css';
 @import 'fumadocs-ui/css/preset.css';
+
+:root {
+  --ai-accent: oklch(0.72 0.15 62);
+}
+
+.dark {
+  --ai-accent: oklch(0.82 0.14 78);
+}
+
+@theme inline {
+  --color-ai: var(--ai-accent);
+}
+
+::selection {
+  background: color-mix(in oklch, var(--ai-accent) 35%, transparent);
+}
+
+.home-nav #nd-nav > div {
+  max-width: 1040px;
+}
+
+.skill-source-wrap pre {
+  width: 100% !important;
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.skill-source-wrap pre > code {
+  width: 100%;
+  min-width: 0;
+}
+
+.skill-source-wrap .line {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

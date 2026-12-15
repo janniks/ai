@@ -3,6 +3,8 @@ title: Workflow
 description: Generic agent management — file conventions, dirs, and the spec > refine > implement workflow.
 ---
 
+> **Historical:** This spec → refine → implement workflow is no longer my active day-to-day flow, kept here for reference.
+
 **tldr:**
 
 - first make a `spec`

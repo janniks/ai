@@ -3,7 +3,16 @@ import path from 'node:path';
 
 const include = /\{\{\s*([\w./-]+)\s*\}\}/g;
 
+export const dynamic = 'force-static';
 export const runtime = 'nodejs';
+
+export async function generateStaticParams() {
+  const dir = path.join(process.cwd(), 'app/[raw]/content');
+  const files = await fs.readdir(dir);
+  return files
+    .filter((f) => f.endsWith('.md'))
+    .map((f) => ({ raw: f.slice(0, -3) }));
+}
 
 export async function GET(
   _request: Request,

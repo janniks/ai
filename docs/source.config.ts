@@ -1,15 +1,5 @@
-import {
-  defineConfig,
-  defineDocs,
-  frontmatterSchema,
-  metaSchema,
-} from 'fumadocs-mdx/config';
+import { defineConfig } from 'fumadocs-mdx/config';
 import rehypeRaw from 'rehype-raw';
-
-export const docs = defineDocs({
-  docs: { schema: frontmatterSchema },
-  meta: { schema: metaSchema },
-});
 
 export default defineConfig({
   mdxOptions: {

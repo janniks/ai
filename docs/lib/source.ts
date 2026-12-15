@@ -1,9 +1,12 @@
-import { docs } from '@/.source';
+import { defineDocs } from 'fumadocs-mdx/macro';
 import { loader } from 'fumadocs-core/source';
 
-// See https://fumadocs.vercel.app/docs/headless/source-api for more info
+const docs = defineDocs({
+  dir: 'content/docs',
+  docs: { async: false },
+});
+
 export const source = loader({
-  // it assigns a URL to your pages
   baseUrl: '/docs',
   source: docs.toFumadocsSource(),
 });

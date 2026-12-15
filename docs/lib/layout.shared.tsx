@@ -23,7 +23,9 @@ export function baseOptions(): BaseLayoutProps {
         </>
       ),
     },
-    // see https://fumadocs.dev/docs/ui/navigation/links
+    githubUrl: 'https://github.com/janniks/ai',
+    // Keep links empty here so Fumadocs does not duplicate them in the /docs sidebar;
+    // landing page nav links live in app/(home)/layout.tsx.
     links: [],
   };
 }
