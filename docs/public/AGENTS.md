@@ -6,6 +6,8 @@
 
 > **Simple made easy.** Rich Hickey / Steve Jobs style. Every change should make the system simpler, not just add to it.
 
+- Optimize for human review and maintainability
+- Surgical changes: low complexity combined with low LoC, without complecting
 - Functional, idiomatic, well-abstracted
 - Simplify the plan first, then make notes on how to edit
 - No premature abstractions/DRY (it's overrated)
@@ -18,6 +20,8 @@
 - All work in md files, in-repo. No GitHub issues unless explicitly asked.
 - Short bullets, few full sentences. Readable at 1/4 desktop width or on mobile.
 - Commit after each meaningful change.
+- Write outputs (images, data, reports, logs, scripts worth rerunning) into the repo, gitignored if needed — never to scratchpad, `/tmp`, or memory only. Nothing should be lost on reboot.
+  - Scratchpad/`/tmp` only for tiny one-off scripts or command combos, sparingly.
 
 ### Directories
 
