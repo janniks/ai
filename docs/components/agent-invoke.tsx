@@ -81,7 +81,7 @@ function AgentIcon({
           viewBox="96 96 320 320"
           fill="none"
           aria-hidden="true"
-          className={`${className} shrink-0`}
+          className={`${className} shrink-0 scale-90`}
         >
           <path
             d="M320 224V352H192V224H320Z"
