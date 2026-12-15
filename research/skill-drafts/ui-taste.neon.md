@@ -1,5 +1,6 @@
 ---
 name: ui-taste
+status: deferred
 description: Apply small, targeted UI tweaks without layout shifts or unrequested restyling. Use when the user nudges UI with phrases like a little, slightly, one stop, too far, split the difference, or mentions layout shift or pixel perfect.
 ---
 

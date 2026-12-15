@@ -1,16 +1,14 @@
 ---
 name: handoff
-description: Write a durable, self-contained markdown handoff file so another agent or session can continue the work. Use this when the user asks for a handoff or wants another agent, machine, or session to pick up.
+description: Write a durable, self-contained markdown handoff file so another agent or session can continue the work. Use when the user asks for a handoff or wants another agent, machine, or session to pick up.
 ---
 
 # Handoff
 
-Save the handoff in a durable location that is reachable outside this environment. Never write it to a temporary folder or scratchpad.
+Write a self-contained markdown handoff file summarising the current conversation so a fresh agent or session can continue the work. If the user names a focus or receiver, tailor the handoff to that. Write from what the conversation and repository already establish, without starting new research unless asked.
 
-By default, save it in the current working directory or repository root. If the receiver works elsewhere, write it in the folder the user names. Name it `HANDOFF.md`, or `HANDOFF-<topic>.md` when a topic helps or the folder is shared.
+Save it in a durable location reachable outside this environment, never in a temporary folder or scratchpad. By default, save it in the current working directory or repository root (or the folder the user names), named `HANDOFF.md` or `HANDOFF-<topic>.md`. Do not commit it unless asked.
 
-Write from what the conversation and repository already establish, without starting new research unless asked.
+Open with who it is for, the current state, what to do first, and any active working constraints the receiver must follow. Do not duplicate content already captured in other artifacts (specs, plans, issues, commits, diffs, or files); reference them by path or URL instead.
 
-Make the file self-contained for a cold reader. Open with who it is for, the current state, and what to do first. Reference existing specs, plans, commits, or files by path instead of repeating them. Include any active working constraints the receiver must follow.
-
-If the handoff goes to another machine or person, leave out secrets, usernames, and machine-specific paths. Do not commit the handoff file unless asked. End your reply with the file path and a one-line summary.
+Redact any sensitive information (API keys, passwords, secrets, usernames, or machine-specific paths), especially when handing off externally to another machine or person. End your reply with the file path and a one-line summary.

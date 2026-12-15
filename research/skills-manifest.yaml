@@ -1,0 +1,414 @@
+# Curation metadata for janniks-ai skills, rules, and drafts.
+# Kept separate so shipped SKILL.md files stay strictly agentskills.io spec-compatible.
+version: 1
+updated: 2026-12-15
+
+skills:
+  - name: academic
+    status: ready
+    location: skills/academic
+    cluster: codebase-and-style
+    invocation: human-only
+    composable: true
+  - name: bayesian
+    status: ready
+    location: skills/bayesian
+    cluster: exploration
+    invocation: human-only
+    composable: true
+  - name: chat-md
+    status: ready
+    location: skills/chat-md
+    cluster: existing
+    invocation: human-only
+    composable: false
+  - name: code-graph
+    status: ready
+    location: skills/code-graph
+    cluster: exploration
+    invocation: human-only
+    composable: true
+  - name: code-review
+    status: ready
+    location: skills/code-review
+    cluster: existing
+    invocation: auto
+    composable: false
+  - name: commit
+    status: ready
+    location: skills/commit
+    cluster: workflows
+    invocation: auto
+    composable: false
+  - name: connected-papers
+    status: ready
+    location: skills/connected-papers
+    cluster: exploration
+    invocation: auto
+    composable: false
+  - name: create-spec
+    status: ready
+    location: skills/create-spec
+    cluster: existing
+    invocation: human-only
+    composable: false
+  - name: conventions
+    status: ready
+    location: skills/conventions
+    cluster: codebase-and-style
+    invocation: auto
+    composable: false
+  - name: debug
+    status: ready
+    location: skills/debug
+    cluster: workflows
+    invocation: auto
+    composable: false
+  - name: deep
+    status: ready
+    location: skills/deep
+    cluster: exploration
+    invocation: auto
+    composable: true
+  - name: diff-first
+    status: ready
+    location: skills/diff-first
+    cluster: scope-and-execution
+    invocation: auto
+    composable: true
+  - name: diffuse
+    status: ready
+    location: skills/diffuse
+    cluster: workflows
+    invocation: human-only
+    composable: false
+    other_machine_mining: true
+  - name: dry-run
+    status: ready
+    location: skills/dry-run
+    cluster: scope-and-execution
+    invocation: auto
+    composable: true
+    archived_previous: research/archive/skills/dry-run
+  - name: economical
+    status: ready
+    location: skills/economical
+    cluster: scope-and-execution
+    invocation: human-only
+    composable: true
+    other_machine_mining: true
+  - name: explore-first
+    status: ready
+    location: skills/explore-first
+    cluster: exploration
+    invocation: auto
+    composable: true
+  - name: find-conventions
+    status: ready
+    location: skills/find-conventions
+    cluster: codebase-and-style
+    invocation: human-only
+    composable: false
+  - name: first-principles
+    status: ready
+    location: skills/first-principles
+    cluster: exploration
+    invocation: human-only
+    composable: true
+  - name: handoff
+    status: ready
+    location: skills/handoff
+    cluster: workflows
+    invocation: auto
+    composable: false
+  - name: human-review
+    status: ready
+    location: skills/human-review
+    cluster: existing
+    invocation: human-only
+    composable: false
+  - name: idiomatic
+    status: ready
+    location: skills/idiomatic
+    cluster: codebase-and-style
+    invocation: human-only
+    composable: true
+  - name: implement
+    status: ready
+    location: skills/implement
+    cluster: existing
+    invocation: human-only
+    composable: false
+  - name: improve-codebase-architecture
+    status: ready
+    location: skills/improve-codebase-architecture
+    cluster: existing
+    invocation: human-only
+    composable: false
+  - name: labs
+    status: ready
+    location: skills/labs
+    cluster: prototyping
+    invocation: human-only
+    composable: false
+  - name: notes
+    status: ready
+    location: skills/notes
+    cluster: workflows
+    invocation: human-only
+    composable: false
+  - name: options-first
+    status: ready
+    location: skills/options-first
+    cluster: scope-and-execution
+    invocation: human-only
+    composable: true
+  - name: orchestrate
+    status: ready
+    location: skills/orchestrate
+    cluster: workflows
+    invocation: human-only
+    composable: true
+  - name: package-stack
+    status: ready
+    location: skills/package-stack
+    cluster: existing
+    invocation: human-only
+    composable: false
+  - name: prepare-commit
+    status: ready
+    location: skills/prepare-commit
+    cluster: workflows
+    invocation: auto
+    composable: false
+    archived_previous: research/archive/skills/prepare-commit
+  - name: primitives-map
+    status: ready
+    location: skills/primitives-map
+    cluster: exploration
+    invocation: human-only
+    composable: false
+  - name: prior-art
+    status: ready
+    location: skills/prior-art
+    cluster: exploration
+    invocation: human-only
+    composable: true
+  - name: proactive
+    status: ready
+    location: skills/proactive
+    cluster: scope-and-execution
+    invocation: human-only
+    composable: true
+  - name: prototype
+    status: ready
+    location: skills/prototype
+    cluster: prototyping
+    invocation: human-only
+    composable: false
+    archived_previous: research/archive/skills/prototype
+  - name: refine-spec
+    status: ready
+    location: skills/refine-spec
+    cluster: existing
+    invocation: human-only
+    composable: false
+  - name: semantic-scholar
+    status: ready
+    location: skills/semantic-scholar
+    cluster: exploration
+    invocation: auto
+    composable: false
+  - name: session-find
+    status: ready
+    location: skills/session-find
+    cluster: workflows
+    invocation: human-only
+    composable: false
+  - name: session-recall
+    status: ready
+    location: skills/session-recall
+    cluster: workflows
+    invocation: auto
+    composable: false
+  - name: simple
+    status: ready
+    location: skills/simple
+    cluster: scope-and-execution
+    invocation: auto
+    composable: true
+  - name: ste
+    status: ready
+    location: skills/ste
+    cluster: codebase-and-style
+    invocation: human-only
+    composable: true
+  - name: summary
+    status: ready
+    location: skills/summary
+    cluster: workflows
+    invocation: auto
+    composable: false
+  - name: surgical
+    status: ready
+    location: skills/surgical
+    cluster: scope-and-execution
+    invocation: auto
+    composable: true
+  - name: tdd
+    status: ready
+    location: skills/tdd
+    cluster: existing
+    invocation: human-only
+    composable: false
+  - name: tests
+    status: ready
+    location: skills/tests
+    cluster: workflows
+    invocation: auto
+    composable: false
+  - name: tick
+    status: ready
+    location: skills/tick
+    cluster: workflows
+    invocation: human-only
+    composable: true
+  - name: unsure
+    status: ready
+    location: skills/unsure
+    cluster: scope-and-execution
+    invocation: human-only
+    composable: true
+  - name: use-existing
+    status: ready
+    location: skills/use-existing
+    cluster: codebase-and-style
+    invocation: human-only
+    composable: true
+  - name: voice
+    status: ready
+    location: skills/voice
+    cluster: workflows
+    invocation: auto
+    composable: true
+  - name: wall-clock
+    status: ready
+    location: skills/wall-clock
+    cluster: scope-and-execution
+    invocation: human-only
+    composable: true
+    other_machine_mining: true
+  - name: worktree
+    status: ready
+    location: skills/worktree
+    cluster: workflows
+    invocation: auto
+    composable: true
+
+skills_wip:
+  - name: ascii
+    status: wip
+    location: skills-wip/ascii
+    cluster: codebase-and-style
+    invocation: auto
+    composable: false
+  - name: creative
+    status: wip
+    location: skills-wip/creative
+    cluster: exploration
+    invocation: auto
+    composable: true
+  - name: docs-sync
+    status: wip
+    location: skills-wip/docs-sync
+    cluster: workflows
+    invocation: auto
+    composable: false
+    other_machine_mining: true
+  - name: for-now
+    status: wip
+    location: skills-wip/for-now
+    cluster: scope-and-execution
+    invocation: auto
+    composable: true
+  - name: naming
+    status: wip
+    location: skills-wip/naming
+    cluster: codebase-and-style
+    invocation: auto
+    composable: false
+    other_machine_mining: true
+  - name: reduce
+    status: wip
+    location: skills-wip/reduce
+    cluster: scope-and-execution
+    invocation: auto
+    composable: true
+  - name: secret-scan
+    status: wip
+    location: skills-wip/secret-scan
+    cluster: workflows
+    invocation: auto
+    composable: false
+  - name: sign-later
+    status: wip
+    location: skills-wip/sign-later
+    cluster: workflows
+    invocation: human-only
+    composable: false
+  - name: step-by-step
+    status: wip
+    location: skills-wip/step-by-step
+    cluster: scope-and-execution
+    invocation: auto
+    composable: true
+  - name: write-pr-description
+    status: wip
+    location: skills-wip/write-pr-description
+    cluster: workflows
+    invocation: auto
+    composable: false
+  - name: youtube-transcript
+    status: wip
+    location: skills-wip/youtube-transcript
+    cluster: workflows
+    invocation: auto
+    composable: false
+
+rules:
+  - name: git-key
+    kind: rule
+    location: rules/git-key.md
+    notes: Always-on rule for hardware-key signed git workflows.
+
+deferred:
+  - name: complete-list
+    location: research/skill-drafts/complete-list.neon.md
+  - name: deps
+    location: research/skill-drafts/deps.neon.md
+  - name: pr-comments
+    location: research/skill-drafts/pr-comments.neon.md
+  - name: ui-taste
+    location: research/skill-drafts/ui-taste.neon.md
+  - name: verify
+    location: research/skill-drafts/verify.neon.md
+
+deprecated:
+  - name: annotations
+    location: research/skill-drafts/annotations.neon.md
+  - name: ci-fix
+    location: research/skill-drafts/ci-fix.neon.md
+  - name: explain
+    location: research/skill-drafts/explain.neon.md
+  - name: recommend
+    location: research/skill-drafts/recommend.neon.md
+  - name: status # folded into summary
+    location: research/skill-drafts/status.neon.md
+  - name: zz-deprecated-explore-repo
+    location: research/skill-drafts/zz-deprecated-explore-repo.neon.md
+
+archived_originals:
+  - research/archive/skills/dry-run
+  - research/archive/skills/prepare-commit
+  - research/archive/skills/prototype
+  - research/archive/skills/diagnosing-bugs

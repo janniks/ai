@@ -1,5 +1,6 @@
 ---
 name: explain
+status: deprecated
 description: Stop on an unclear point and explain it plainly before acting on it. Use when the user asks to explain further, elaborate, walk them through something, break it down, or says wdym or i don't get it.
 ---
 

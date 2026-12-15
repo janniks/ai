@@ -1,5 +1,6 @@
 ---
 name: complete-list
+status: deferred
 description: Build a complete list from a direct source instead of memory, and mark it partial when it is. Use when asked for a full list, complete list, where else something appears, or whether anything was missed.
 ---
 

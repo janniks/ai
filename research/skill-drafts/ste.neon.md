@@ -5,9 +5,9 @@ description: Write in ASD-STE100 Simplified Technical English (STE) with less ja
 
 # STE
 
-Try to write in ASD-STE100 Simplified Technical English (STE). Sentences should stay simple and follow the same structure. Use few adjectives and adverbs.
+Write in ASD-STE100 Simplified Technical English (STE) where possible. Sentences should stay simple and follow the same structure. Use few adjectives and adverbs.
 
-Try to state plain facts and avoid clever phrasing. Keep full technical depth when you simplify the language.
+State plain facts and avoid clever phrasing. Keep full technical depth when you simplify the language.
 
 Prefer established technical terms or common words over terms invented in the thread or project.
 

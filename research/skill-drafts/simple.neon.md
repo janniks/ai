@@ -5,11 +5,11 @@ description: Steer work toward simple, untangled design with low LoC and low com
 
 # Simple
 
-Simple means untangled, with few concepts and few parts. Prefer the simple design over the easy or quick route.
+"Simple Made Easy." Simple means untangled, with few concepts and few parts. Prefer the simple design over the easy, quick, or complected route.
 
-Try to aim for low LoC and low complexity together, with no fixed number. The feature set should stay the same. If a simpler path would drop something, surface that trade first.
+Aim for low LoC and low complexity together, with no fixed number. The feature set should stay the same. If a simpler path would drop something, surface that trade first.
 
-Prefer Unix philosophy and a few deep modules with small interfaces. An abstraction should carry real meaning. Leave out what is not needed now.
+Prefer Unix philosophy, clean seams, and a few deep modules with small, clean interfaces. Keep extensions or plugins decoupled at clear boundaries. An abstraction should carry real meaning. Leave out what is not needed now.
 
 ## In the developer's own words
 

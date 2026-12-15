@@ -1,5 +1,6 @@
 ---
 name: secret-scan
+status: wip
 description: Scan files and full git history for secrets or sensitive data before publishing a repository. Use this when the user asks to scan history, check for anything leakable or sensitive, or check a repo before making it public.
 ---
 

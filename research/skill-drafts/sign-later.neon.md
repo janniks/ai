@@ -1,11 +1,13 @@
 ---
 name: sign-later
-description: Work ahead with unsigned commits so the user can re-sign everything in one pass before pushing. Use this when the user asks to work ahead, commit unsigned, or re-sign later on a branch, stack, or worktree.
+status: wip
+disable-model-invocation: true
+description: Work ahead with unsigned commits in a hardware-security-key environment so the user can re-sign everything in one pass before pushing. Invoke explicitly when working ahead on a branch, stack, or worktree.
 ---
 
 # Sign Later
 
-Work ahead in your own branch, stack, or worktree by making small, reviewable unsigned commits. Leave all signing, re-signing, and pushing to the user.
+Use this alongside `git-key` when working in a hardware-security-key environment. Work ahead in your own branch, stack, or worktree by making small, reviewable unsigned commits. Leave all signing, re-signing, and pushing to the user.
 
 Avoid rewriting commits that are already signed and pushed unless the user agrees first. Rewriting them drops signatures and can dismiss approvals. Do not disable git hooks.
 

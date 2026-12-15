@@ -1,0 +1,79 @@
+# History of locally disabled third-party skills (moved to ~/.agents/skills/.disabled/)
+disabled:
+  - name: composto
+  - name: create-plan
+  - name: efficient-dispatch
+    source: Necmttn/ax
+    url: https://github.com/Necmttn/ax.git
+    path: skills/efficient-dispatch/SKILL.md
+    installed_at: 2026-06-16T07:44:10.949Z
+  - name: grill-with-docs
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: skills/engineering/grill-with-docs/SKILL.md
+    installed_at: 2026-05-18T10:38:07.763Z
+  - name: prd-to-plan
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: prd-to-plan/SKILL.md
+    installed_at: 2026-04-13T21:23:59.216Z
+  - name: setup-matt-pocock-skills
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: skills/engineering/setup-matt-pocock-skills/SKILL.md
+    installed_at: 2026-05-18T10:38:10.753Z
+  - name: to-issues
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: skills/engineering/to-issues/SKILL.md
+    installed_at: 2026-05-18T10:38:11.079Z
+  - name: to-prd
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: skills/engineering/to-prd/SKILL.md
+    installed_at: 2026-05-18T10:38:11.419Z
+  - name: to-spec
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: skills/engineering/to-spec/SKILL.md
+    installed_at: 2026-07-10T13:00:57.610Z
+  - name: to-tickets
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: skills/engineering/to-tickets/SKILL.md
+    installed_at: 2026-07-10T13:00:57.996Z
+  - name: triage
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: skills/engineering/triage/SKILL.md
+    installed_at: 2026-05-18T10:38:11.766Z
+  - name: vercel-composition-patterns
+    source: vercel-labs/agent-skills
+    url: https://github.com/vercel-labs/agent-skills.git
+    path: skills/composition-patterns/SKILL.md
+    installed_at: 2026-06-11T08:09:31.404Z
+  - name: vercel-react-best-practices
+    source: vercel-labs/agent-skills
+    url: https://github.com/vercel-labs/agent-skills.git
+    path: skills/react-best-practices/SKILL.md
+    installed_at: 2026-06-11T08:09:31.393Z
+  - name: vercel-react-view-transitions
+    source: vercel-labs/agent-skills
+    url: https://github.com/vercel-labs/agent-skills.git
+    path: skills/react-view-transitions/SKILL.md
+    installed_at: 2026-06-11T08:09:31.401Z
+  - name: write-a-prd
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: write-a-prd/SKILL.md
+    installed_at: 2026-04-13T21:23:43.367Z
+  - name: write-a-skill
+    source: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    path: skills/productivity/write-a-skill/SKILL.md
+    installed_at: 2026-04-13T21:25:15.138Z
+  - name: writing-guidelines
+    source: vercel-labs/agent-skills
+    url: https://github.com/vercel-labs/agent-skills.git
+    path: skills/writing-guidelines/SKILL.md
+    installed_at: 2026-06-11T08:09:31.404Z

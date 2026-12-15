@@ -1,5 +1,6 @@
 ---
 name: deps
+status: deferred
 description: Clear a vulnerability advisory or bring dependencies up to date with the smallest clean change while keeping supply-chain guards intact. Use this when the user asks to fix a CVE, handle vulns or audit findings, update all deps, or bump dependencies.
 ---
 

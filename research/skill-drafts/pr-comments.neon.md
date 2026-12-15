@@ -1,5 +1,6 @@
 ---
 name: pr-comments
+status: deferred
 description: Check pull request review comments or numbered findings against the code, fix valid ones, and report back per item. Use this when the user asks to address PR comments, review comments, or fix the findings.
 ---
 

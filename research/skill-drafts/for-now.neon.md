@@ -1,5 +1,6 @@
 ---
 name: for-now
+status: wip
 description: Build only the slice named for now and record parked items where they will be found again. Use when the user says for now, later, park it, defer, mvp, icebox, or good enough.
 ---
 

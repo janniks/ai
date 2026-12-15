@@ -1,5 +1,6 @@
 ---
 name: recommend
+status: deprecated
 description: Give one clear pick with its main trade-off, or a direct verdict on the user's plan, before acting. Use when the user asks for advice, recs, what you think, or whether a plan makes sense.
 ---
 

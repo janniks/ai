@@ -1,1 +1,45 @@
 surgical r6 accepted 2026-11-30 (8/10); do not regenerate
+
+surgical.neon.md accepted 2026-12-10; skill done
+deep.neon.md accepted 2026-12-10; skill done
+ste.neon.md accepted 2026-12-10; skill done
+diff-first.neon.md accepted 2026-12-10; skill done
+options-first.neon.md accepted 2026-12-10 (renamed from you-decide.neon.md); skill done
+prior-art.neon.md accepted 2026-12-10; skill done
+wall-clock.neon.md accepted 2026-12-10; skill done
+explore-first.neon.md accepted 2026-12-10; skill done
+creative.neon.md accepted 2026-12-10 (status: wip); skill done
+economical.neon.md accepted 2026-12-10; skill done
+youtube-transcript.neon.md accepted 2026-12-10 (status: wip); skill done
+first-principles.neon.md accepted 2026-12-10; skill done
+bayesian.neon.md accepted 2026-12-10; skill done
+simple.neon.md accepted 2026-12-10; skill done
+conventions.neon.md accepted 2026-12-10; skill done
+code-graph.neon.md accepted 2026-12-10; skill done
+idiomatic.neon.md accepted 2026-12-10; skill done
+reduce.neon.md accepted 2026-12-10 (status: wip); approved-ish for now
+use-existing.neon.md accepted 2026-12-10; skill done
+unsure.neon.md accepted 2026-12-10; skill done
+proactive.neon.md accepted 2026-12-10; skill done
+diffuse.neon.md accepted 2026-12-10; skill done
+academic.neon.md accepted 2026-12-10; skill done
+step-by-step.neon.md accepted 2026-12-10 (status: wip); skill done
+tick.neon.md accepted 2026-12-10; skill done
+dry-run.neon.md accepted 2026-12-10; skill done
+orchestrate.neon.md accepted 2026-12-10; skill done
+ascii.neon.md accepted 2026-12-10 (status: wip); skill done
+summary.neon.md accepted 2026-12-11; skill done
+commit.neon.md accepted 2026-12-11; skill done
+worktree.neon.md accepted 2026-12-11; skill done
+prepare-commit.neon.md accepted 2026-12-11; skill done
+debug.neon.md accepted 2026-12-11; skill done
+handoff.neon.md accepted 2026-12-11; skill done
+notes.neon.md accepted 2026-12-11; skill done
+session-recall.neon.md accepted 2026-12-11; skill done
+session-find.neon.md accepted 2026-12-12; skill done
+git-key.neon.md accepted 2026-12-12 (kind: rule); approved for now
+secret-scan.neon.md accepted 2026-12-12 (status: wip); skill done
+sign-later.neon.md accepted 2026-12-12 (status: wip, disable-model-invocation: true); approved for now
+write-pr-description.neon.md accepted 2026-12-12 (status: wip); skill done
+for-now.neon.md accepted 2026-12-12 (status: wip); approved for now
+tests.neon.md accepted 2026-12-15; skill done

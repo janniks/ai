@@ -1,5 +1,6 @@
 ---
 name: verify
+status: deferred
 description: Check stated claims one by one against primary sources and return a verdict and source for each. Use this when the user asks to verify, double check, recheck, fact check, check the source, or asks are you sure.
 ---
 

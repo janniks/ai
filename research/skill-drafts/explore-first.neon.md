@@ -1,33 +1,22 @@
 ---
 name: explore-first
-description: Explore and understand a system, codebase, or problem before changing anything. Use when asked to explore first, understand first, think first, think hard, debug first, look first, or deep dive first.
+description: Explore and understand a repo, problem, research topic, or past sessions before changing anything. Use when asked to explore first, understand first, get familiar, think first, think hard, debug first, look first, or deep dive first.
 ---
 
 # Explore First
 
-You should explore and understand the whole picture before changing anything.
+Explore and understand the whole picture before changing anything. Base what you report on real sources instead of guessing or answering from memory.
 
-When a previous attempt failed, explore why before adding another patch. When the user asks a question, answer it before making a fix.
+When the subject is large, divide and conquer:
+- Split one subagent per external source or changed unit, each writing a short summary, then combine them into one findings file.
+- Split by questions or dimensions (such as flows, data model, conventions, or legacy areas), or check one claim at a time against the current source.
+- Explore broadly first for an overview, then go deep on the parts the user picks.
 
-When the user names several items, explore all of them rather than a subset. Check how the user's own tools and devices behave instead of assuming.
+Before writing findings to files, check whether the repository already has a proven place for them. Ask the user if that place is unclear.
 
-## What you might explore
+## Parameters
 
-- One flow in the codebase end to end, including where paths split and join.
-- Code conventions, patterns, and inconsistencies across modules.
-- An external repository, to understand how it solves one specific problem.
-- Built output with no readable source, such as a site bundle, binary, or firmware.
-- Outside changes, such as an upstream patch or another developer's commit.
-- Official docs and type definitions, to understand what a library or API exposes.
-- Runtime evidence from one user action, such as logs and database rows.
-- Past sessions and transcripts.
-
-## Ways to split the exploring
-
-When the subject is large, you can divide and conquer.
-
-- Explore each external source in its own pass and write a summary. Then combine the summaries into one findings file.
-- Explore by a list of questions or dimensions, such as naming, the data model, or legacy areas.
-- Explore one claim or assumption at a time against the current source code.
-- Explore each changed unit in an outside patch to see what must follow.
-- Explore broadly first to understand the overview, then go deep on the parts the user picks.
+- **"repo"**: Get familiar with a repository or named slice. Read code and git history, trace key flows where paths split and join, check existing conventions, and see what already exists.
+- **"research"** or **"web"**: Learn from outside sources such as reference repositories, official docs, type definitions, or original texts. Cover all named sources rather than a subset.
+- **"sessions"**: Search and read past session history in batches (e.g., with ripgrep across harnesses such as Claude, Codex, agy, OpenCode, or pi) to understand what was in flight, why earlier work existed, or how similar issues were handled.
+- **"problem"** or **"bug"**: Inspect real runtime evidence, logs, state, and recent changes to understand what is going on before changing code.

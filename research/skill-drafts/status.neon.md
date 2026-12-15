@@ -1,5 +1,6 @@
 ---
 name: status
+status: deprecated
 description: Answer a status ping with a short, glanceable summary built from live state. Use this when the user asks for status, progress, where we are, an update, an ETA, or what needs them.
 ---
 

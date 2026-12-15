@@ -1,5 +1,6 @@
 ---
 name: annotations
+status: deprecated
 description: Apply a batch of the user's own notes, check the result, and answer every item. Use this when the user sends page feedback, annotations, left notes, or asks to apply these comments.
 ---
 

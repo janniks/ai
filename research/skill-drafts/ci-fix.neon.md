@@ -1,5 +1,6 @@
 ---
 name: ci-fix
+status: deprecated
 description: Diagnose a failed CI, release, or deploy run and prepare a minimal local fix without pushing. Use this when the user says CI failed, check gh, gh debug, release failed, publish did not run, or pastes a failed run log.
 ---
 
