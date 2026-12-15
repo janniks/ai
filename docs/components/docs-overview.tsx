@@ -15,9 +15,10 @@ const DOCS_NEXT_CARDS = [
     href: '/docs/ideas',
   },
   {
-    title: 'AGENTS.md',
-    description: 'Always-on rules and starter setup prompt for repositories.',
-    href: '/agents',
+    title: 'Prompts',
+    description:
+      'Setup prompts (/agents, /server, /status) and composable agent-lock snippets.',
+    href: '/docs/prompts',
   },
 ];
 

@@ -49,9 +49,9 @@ export function Skills({ groups }: SkillsProps) {
           <div className="bg-fd-background pt-3 pb-1">
             <div
               key={active.name}
-              className="flex h-44 flex-col justify-between rounded-2xl bg-fd-foreground/[0.04] p-4 transition-opacity duration-200 ease-out dark:bg-fd-foreground/[0.06] motion-reduce:transition-none sm:h-40 sm:p-5"
+              className="flex h-[11.5rem] flex-col justify-between rounded-2xl bg-fd-foreground/[0.04] p-4 transition-opacity duration-200 ease-out dark:bg-fd-foreground/[0.06] motion-reduce:transition-none sm:h-44 sm:px-5 sm:py-4"
             >
-              <div className="space-y-1.5 overflow-hidden">
+              <div className="space-y-1.5">
                 <div className="flex items-center gap-2">
                   <span className="font-mono text-[13px] font-medium text-fd-foreground">
                     {active.name}
@@ -72,7 +72,9 @@ export function Skills({ groups }: SkillsProps) {
               <div className="flex items-center justify-between gap-3 pt-2">
                 <Copy
                   text={`npx skills add janniks/ai/${active.name}`}
-                  className="rounded-lg px-2 py-1 text-[11.5px]"
+                  compact
+                  truncate
+                  className="rounded-lg py-1 leading-[1.35]"
                 />
                 <Link
                   href={active.href}

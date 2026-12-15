@@ -18,9 +18,9 @@ const NEXT_CARDS = [
     href: '/docs',
   },
   {
-    title: 'AGENTS.md',
-    description: 'Always-on rules and starter setup prompt for repos.',
-    href: '/agents',
+    title: 'Prompts',
+    description: 'Setup prompts and composable snippets for AGENTS.md.',
+    href: '/docs/prompts',
   },
   {
     title: 'Ideas',

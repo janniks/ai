@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createSearchAPI, type Index } from 'fumadocs-core/search/server';
+import { getAllPromptDocs } from '@/lib/prompts';
 import { getAllSkillNames, getSkillMeta } from '@/lib/skills';
 import { source } from '@/lib/source';
 
@@ -48,6 +49,15 @@ function buildIndexes(): Index[] {
       description: skill.description,
       url,
       content: `${skill.description}\n${body}`,
+    });
+  }
+
+  for (const doc of getAllPromptDocs()) {
+    indexes.push({
+      title: `${doc.title} (Prompt)`,
+      description: doc.summary,
+      url: doc.href,
+      content: doc.raw,
     });
   }
 

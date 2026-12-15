@@ -14,8 +14,9 @@ export default function Layout({ children }: LayoutProps<'/'>) {
         links={[
           { text: 'Docs', url: '/docs' },
           { text: 'Skills', url: '/docs/skills' },
+          { text: 'Prompts', url: '/docs/prompts' },
           { text: 'Ideas', url: '/docs/ideas' },
-          { text: 'AGENTS.md', url: '/agents' },
+          { text: 'AGENTS.md', url: '/AGENTS.md' },
         ]}
       >
         {children}
