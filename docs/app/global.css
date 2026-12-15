@@ -18,8 +18,8 @@
   background: color-mix(in oklch, var(--ai-accent) 35%, transparent);
 }
 
-.home-nav #nd-nav > div {
-  max-width: 1040px;
+.home-nav #nd-nav {
+  --fd-layout-width: 1040px;
 }
 
 .skill-source-wrap pre {
