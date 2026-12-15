@@ -2,6 +2,7 @@
 title: create-spec
 name: create-spec
 description: Create a spec through user interview, codebase exploration, and module design, then save to ./specs/<feature>.md. Use when user wants to write a spec or plan a new feature.
+disable-model-invocation: true
 ---
 
 This skill is invoked when the user wants to create a spec. Skip steps you don't consider necessary.

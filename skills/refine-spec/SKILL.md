@@ -2,6 +2,7 @@
 title: refine-spec
 name: refine-spec
 description: Deepen an existing spec toward a half-implementation — interface shapes, code examples, size estimates, vertical slices. Use when a spec covers a complex feature that needs more thinking before implementing, or the user asks to refine a spec.
+disable-model-invocation: true
 ---
 
 # Refine Spec

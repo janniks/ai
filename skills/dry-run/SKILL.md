@@ -1,15 +1,12 @@
 ---
-title: dry-run
 name: dry-run
-description: Do all the thinking for a change but make none of it — read-only, then report findings as a clustered table.
-disable-model-invocation: true
+description: Go as far as possible safely without executing side effects or making non-read-only changes until the user approves. Use when the user asks for a dry run, read only, analyse only, or no changes yet.
 ---
 
 # Dry Run
 
-Compose this with any request. It changes *how* the work runs, not *what* it is: take the request as far as thinking goes, then stop at the edit.
+Explore as a dry-run. Go as far as possible safely without executing side effects or making non-read-only changes before the user approves. Do the work as deeply as a real change, and verify claims with read-only checks instead of guessing.
 
-- **Think it through for real.** Go as deep as an actual implementation — read the code, follow the seams, decide exactly what you'd change and where. The output is a plan you could execute verbatim, not a vibe check.
-- **Touch nothing.** No edits, writes, commits, or irreversible commands. Read-only the whole way.
-- **Report a table.** Findings clustered by theme, most important first — one row per intended change with its location and the what/why. Summarized and easy to skim.
-- **End by asking** whether to apply.
+Stay read-only across follow-up turns until the user gives an explicit go-ahead, and pass this to any subagents. Treat an unclear follow-up as a request to keep exploring without changes.
+
+Report findings in conversation by default, showing what would change and where.
